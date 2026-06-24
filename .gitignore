@@ -1,0 +1,110 @@
+# ==============================================================================
+# VIRTUAL ENVIRONMENTS (Môi trường ảo)
+# ==============================================================================
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+develop-eggs/
+dist/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================================================================
+# PYTHON CACHE & COMPILED BYTES (Bộ nhớ đệm)
+# ==============================================================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.mo
+*.pot
+
+# ==============================================================================
+# JUPYTER NOTEBOOKS (Dành cho nghiên cứu/thử nghiệm)
+# ==============================================================================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+# Bỏ chặn dòng dưới nếu không muốn commit file cấu hình cá nhân của Jupyter
+# .jupyter
+
+# ==============================================================================
+# DATA & HEAVY ARTIFACTS (Dữ liệu và file dung lượng lớn)
+# ==============================================================================
+# Bỏ qua toàn bộ thư mục chứa dữ liệu thô/xử lý để tránh tràn bộ nhớ Git
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Các định dạng dữ liệu phổ biến trong nghiên cứu
+*.csv
+*.tsv
+*.jsonl
+*.h5
+*.hdf5
+*.feather
+*.parquet
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.mat
+*.sql
+*.sqlite
+
+# ==============================================================================
+# MODELS & CHECKPOINTS (Trọng số mô hình và kết quả huấn luyện)
+# ==============================================================================
+checkpoints/
+runs/
+outputs/
+results/
+
+# Các định dạng file mô hình phổ biến
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.weights
+*.h5
+*.tflite
+
+# ==============================================================================
+# IDEs / EDITORS / OS CONFIGS (Cấu hình trình chỉnh sửa và Hệ điều hành)
+# ==============================================================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
+
+# ==============================================================================
+# CREDENTIALS & ENVIRONMENT VARIABLES (Bảo mật thông tin)
+# ==============================================================================
+.env
+.env.secret
+.secrets
